@@ -26,3 +26,10 @@ __pycache__/
 *.pyc
 .venv/
 voice-clone/.venv/
+
+# A Method of Programming is a copyrighted book. The scan is also
+# too large for this archive. Spoken chapter scripts stay beside
+# the audio on disk.
+a-method-of-programming/*.pdf
+a-method-of-programming/*.md
+voice-clone/by-source/pg-9.md
